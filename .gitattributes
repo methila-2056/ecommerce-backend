@@ -1,0 +1,14 @@
+# Normalize line endings for text files; keep binary assets untouched
+* text=auto
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.xls binary
+*.docx binary
+*.svg text
